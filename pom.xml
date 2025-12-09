@@ -6,7 +6,7 @@
 
     <groupId>labxx.sict.must.edu.mn</groupId>
     <artifactId>calculator</artifactId>
-    <version>1.0-SNAPSHOT</version>
+    <version>1.1-SNAPSHOT</version>
 
     <properties>
         <maven.compiler.source>17</maven.compiler.source>
@@ -50,9 +50,10 @@
                 <version>${checkstyle.version}</version>
                 <configuration>
                     <configLocation>checkstyle.xml</configLocation>
-                    <failOnViolation>true</failOnViolation> </configuration>
+                    <failOnViolation>true</failOnViolation>
+                </configuration>
                 <executions>
-                    <execution>
+                    <execution> 
                         <id>validate</id>
                         <phase>validate</phase>
                         <goals>
@@ -69,18 +70,21 @@
                 <executions>
                     <execution>
                         <goals>
-                            <goal>prepare-agent</goal> </goals>
+                            <goal>prepare-agent</goal>
+                        </goals>
                     </execution>
                     <execution>
                         <id>report</id>
                         <phase>test</phase>
                         <goals>
-                            <goal>report</goal> </goals>
+                            <goal>report</goal>
+                        </goals>
                     </execution>
                     <execution>
-                        <id>check</id>
+                        <id>default-check</id>
                         <goals>
-                            <goal>check</goal> </goals>
+                            <goal>check</goal>
+                        </goals>
                         <configuration>
                             <rules>
                                 <rule>
@@ -89,7 +93,8 @@
                                         <limit>
                                             <counter>BRANCH</counter>
                                             <value>COVEREDRATIO</value>
-                                            <minimum>1.0</minimum> </limit>
+                                            <minimum>1.0</minimum>
+                                        </limit>
                                     </limits>
                                 </rule>
                             </rules>
