@@ -4,10 +4,12 @@ on:
     branches:
       - develop
       - release/*
+      - feature/* # feature салбарыг нэмсэн
   pull_request:
     branches:
       - develop
       - release/*
+      - feature/* # feature салбарыг нэмсэн
 jobs:
   build-and-test:
     runs-on: ubuntu-latest
@@ -20,7 +22,7 @@ jobs:
           distribution: 'temurin'
       - name: Checkstyle Шалгах
         run: mvn checkstyle:check
-      - name: JUnit Тест ба JaCoCo Coverage Шалгах
-        run: mvn test jacoco:check
+      - name: Maven Build, Test, and Coverage Check
+        run: mvn install  # <--- ЗӨВ КОМАНД: JaCoCo check-ийг автоматаар дуудна
       - name: JaCoCo Тайлан Үүсгэх
         run: mvn jacoco:report
