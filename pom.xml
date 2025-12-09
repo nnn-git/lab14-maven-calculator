@@ -50,7 +50,8 @@
                 <version>${checkstyle.version}</version>
                 <configuration>
                     <configLocation>checkstyle.xml</configLocation>
-                    <failOnViolation>true</failOnViolation> </configuration>
+                    <failOnViolation>true</failOnViolation>
+                </configuration>
                 <executions>
                     <execution>
                         <id>validate</id>
@@ -69,18 +70,21 @@
                 <executions>
                     <execution>
                         <goals>
-                            <goal>prepare-agent</goal> </goals>
+                            <goal>prepare-agent</goal>
+                        </goals>
                     </execution>
                     <execution>
                         <id>report</id>
                         <phase>test</phase>
                         <goals>
-                            <goal>report</goal> </goals>
+                            <goal>report</goal>
+                        </goals>
                     </execution>
                     <execution>
-                        <id>check</id>
+                        <id>default-check</id>
                         <goals>
-                            <goal>check</goal> </goals>
+                            <goal>check</goal>
+                        </goals>
                         <configuration>
                             <rules>
                                 <rule>
