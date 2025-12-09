@@ -1,0 +1,14 @@
+# Maven output
+target/
+
+# IDE files
+.idea/
+.classpath
+.project
+.settings/
+
+# Logs
+*.log
+
+# Bytecode
+*.class
