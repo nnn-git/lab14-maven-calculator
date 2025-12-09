@@ -13,6 +13,5 @@
         <module name="MethodLength">
             <property name="max" value="100"/>
         </module>
-    </module>
-    
-    </module>
+        </module>
+</module>
